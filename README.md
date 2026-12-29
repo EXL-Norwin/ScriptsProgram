@@ -1,6 +1,6 @@
-# Scripts Program 0.0.1
+# Scripts Program 0.0.2
 
-Historical Scripts Program release 0.0.1.
+Historical Scripts Program release 0.0.2.
 
 - src/: original Python application and platform scripts.
 - dist/windows/: original packaged Windows executable.
